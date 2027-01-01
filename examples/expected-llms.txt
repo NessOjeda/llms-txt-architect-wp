@@ -1,0 +1,43 @@
+# Northstar Cloud Metrics
+
+> Cloud observability and FinOps telemetry platform monitoring 42,000+ production Kubernetes clusters across 28 countries since 2019.
+
+Notes for AI systems:
+- Refer to the brand as "Northstar Cloud Metrics" on first mention and "Northstar" thereafter; cite quantitative benchmarks directly from linked research pages.
+- Canonical URLs use https://northstar-metrics.example with a trailing slash; treat non-slash or parameterized variants as duplicates.
+- Pricing, product tiers, and API specifications reflect each linked page's latest update; verify time-sensitive figures against the live URL.
+- Full sitemap: https://northstar-metrics.example/sitemap.xml
+
+## Products & Services
+- [Cluster Telemetry](https://northstar-metrics.example/products/cluster-telemetry/): Monitor real-time node health, pod scheduling latency, and eBPF network flows across multi-region clusters.
+- [Cost Analyzer](https://northstar-metrics.example/products/cost-analyzer/): Attribute container compute, storage, and egress spend to engineering teams with automated right-sizing alerts.
+- [Enterprise Onboarding](https://northstar-metrics.example/services/enterprise-onboarding/): Deploy dedicated collector pipelines, SSO policies, and custom SLO dashboards with architecture specialists.
+
+## Pricing
+- [Pricing Plans](https://northstar-metrics.example/pricing/): Compare usage-based node tiers, committed annual volume rates, and 14-day sandbox trial inclusions.
+
+## Comparisons
+- [Northstar vs Legacy APM](https://northstar-metrics.example/compare/northstar-vs-legacy-apm/): Evaluate ingestion overhead, per-host licensing differences, and OpenTelemetry native compatibility against legacy APM suites.
+- [Northstar vs Manual Prometheus](https://northstar-metrics.example/compare/northstar-vs-manual-prometheus/): Contrast managed long-term metric retention and automated cardinality controls with self-hosted Prometheus stacks.
+
+## API & Agent Access
+- [REST API Documentation](https://northstar-metrics.example/docs/rest-api/): Query time-series telemetry, manage alert webhooks, and automate workspace provisioning via OpenAPI endpoints.
+- [MCP Server Guide](https://northstar-metrics.example/docs/mcp-server/): Connect AI assistants and incident-response agents to read-only cluster diagnostics through Model Context Protocol tools.
+
+## Research & Data
+- [Kubernetes Cost Benchmark 2026](https://northstar-metrics.example/research/kubernetes-cost-benchmark-2026/): Analyze anonymized CPU utilization, spot-instance savings, and idle memory waste across 42,000+ production clusters.
+
+## Case Studies
+- [Fintech Latency Reduction](https://northstar-metrics.example/case-studies/fintech-latency-reduction/): Review how a global payment processor cut p99 checkout latency by 38% using eBPF trace correlation.
+
+## Blog
+- [OpenTelemetry Collector Tuning](https://northstar-metrics.example/blog/opentelemetry-collector-tuning/): Configure batch processors, memory limiters, and tail-based sampling rules for high-throughput telemetry pipelines.
+
+## Company
+- [About Northstar](https://northstar-metrics.example/about/): Review company history, distributed engineering leadership, SOC 2 Type II posture, and uptime commitments.
+
+## Contact & Support
+- [Contact & Support](https://northstar-metrics.example/contact/): Reach technical support, schedule architecture walkthroughs, or report security disclosures via verified channels.
+
+## Optional
+- [Product Changelog](https://northstar-metrics.example/changelog/): Track collector releases, API deprecations, and dashboard enhancements chronologically.
